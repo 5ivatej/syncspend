@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Xcode build output
+DerivedData/
+.deriveddata/
+.modulecache/
+build/
+*.xcresult
+
+# Local logs and scratch files
+.build.log
+codex.txt
